@@ -5,6 +5,10 @@ https://github.com/.*/blob/.*/LICENSE.*
 # External sites that block automated link checkers or are intermittently down
 https://cma.xunta.gal/
 https://www.santiagodecompostela.gal/
+# Red académica gallega (RECETGA): no responde desde los runners de GitHub ni desde fuera
+https://citius.gal/
+https://www.cirp.gal/
+https://www.udc.es/
 
 # Enlaces de la insignia de estrellas: /stargazers devuelve 404 a los clientes
 # anonimos, asi que fallaban todas las entradas en cada ejecucion y tapaban
