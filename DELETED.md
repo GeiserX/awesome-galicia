@@ -52,6 +52,7 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 - [VigoBusAPI](https://github.com/David-Lor/VigoBusAPI) - Sin commits en la rama principal desde 2023-01.
 - [VitrasaTelegramBot](https://github.com/dpeite/VitrasaTelegramBot) - Sin commits en la rama principal desde 2018-03.
 - [wsdlit](https://github.com/amtega/wsdlit) - Sin commits en la rama principal desde 2023-02.
+- [XIADA](https://github.com/crpih/xiada) - Tagger y lematizador para lengua gallega del Centro Ramón Piñeiro para a Investigación en Humanidades. Sin commits en la rama principal desde 2024-06; no se pudo confirmar el servicio activo.
 - [XVM](https://github.com/IET-Xunta/XVM) - Sin commits en la rama principal desde 2014-03.
 - [XVM-TOC](https://github.com/IET-Xunta/XVM-TOC) - Sin commits en la rama principal desde 2013-01.
 - [Yatter](https://github.com/citiususc/yatter) - Herramienta genérica de traducción YARRRML a R2RML, no específica de Galicia.
